@@ -1,5 +1,10 @@
 Welcome to the Leftovers-Project wiki!
 
+
+
+
+
+
 Date: March 23, 2022
 Time- 9:30 AM
 
@@ -12,6 +17,9 @@ div-block
 span-inline
 input-inline
 anchor- inline
+
+
+
 
 
 Date: March 24, 2022
@@ -35,6 +43,10 @@ Explain why the validation works
 Group Answer: Because the conditions that is mentioned are all meeting what is the exactly what happened.
 
 Correct Answer: Because input is a string
+
+
+
+
 
 
 
